@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Story</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="subtitle" id="loveText"></div>
+    <div class="counter" id="counter"></div>
+
+    <div class="cards">
+        <div class="card" onclick="openModal('memories')">Souvenirs</div>
+        <div class="card" onclick="openModal('message')">Message pour toi</div>
+        <div class="card" onclick="openModal('future')">Future Ensemble</div>
+    </div>
+</div>
+
+<!-- MEMORIES -->
+<div class="modal" id="memories">
+<div class="modal-content">
+<div class="close" onclick="closeModal('memories')">✕</div>
+<h2> Quelques Souvenirs </h2>
+
+<div class="gallery">
+<img src="https://picsum.photos/300?1">
+<img src="https://picsum.photos/300?2">
+<img src="https://picsum.photos/300?3">
+<img src="https://picsum.photos/300?4">
+<img src="https://picsum.photos/300?5">
+<img src="https://picsum.photos/300?6">
+<img src="https://picsum.photos/300?7">
+<img src="https://picsum.photos/300?8">
+</div>
+</div>
+</div>
+
+<!-- MESSAGE -->
+<div class="modal" id="message">
+<div class="modal-content">
+<div class="close" onclick="closeModal('message')">✕</div>
+
+<div class="parchment">
+<h2>My Love,</h2>
+<p>
+Écris ici ton message…<br><br>
+Chaque mot ici aura un vrai impact émotionnel ❤️
+</p>
+</div>
+
+</div>
+</div>
+
+<!-- FUTURE -->
+<div class="modal" id="future">
+<div class="modal-content">
+<div class="close" onclick="closeModal('future')">✕</div>
+<h2>Future Together</h2>
+<p>I can't wait to build everything with you.</p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
